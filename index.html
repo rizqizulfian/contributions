@@ -47,8 +47,7 @@ input[type=radio]{position:absolute;opacity:0;width:1px;height:1px}
 .stack input:nth-of-type(1):focus-visible~.seg label:nth-child(1),.stack input:nth-of-type(2):focus-visible~.seg label:nth-child(2){outline:2px solid var(--fg);outline-offset:2px}
 .lang{display:flex;justify-content:flex-end;align-items:center;height:44px;font-size:.75rem;font-weight:500;letter-spacing:.04em;color:var(--soft)}
 .lang span{opacity:.4;font-weight:300}
-.lang label[for=l-id]{justify-content:flex-end}
-.lang label{display:flex;align-items:center;justify-content:center;min-width:24px;height:44px;cursor:pointer;touch-action:manipulation;user-select:none;text-underline-offset:4px}
+.lang label{display:flex;align-items:center;justify-content:center;padding:0 8px;height:44px;cursor:pointer;touch-action:manipulation;user-select:none;text-underline-offset:4px}
 #l-en:checked~.lang label[for=l-en],#l-id:checked~.lang label[for=l-id]{color:var(--fg);text-decoration:underline;text-decoration-thickness:1px}
 #l-en:focus-visible~.lang label[for=l-en],#l-id:focus-visible~.lang label[for=l-id]{outline:2px solid var(--fg);border-radius:4px}
 article{display:none}
@@ -114,6 +113,7 @@ tbody th{font-weight:600}
 body{padding:28px 20px 80px}
 main{max-width:65ch;margin:0 auto;position:relative}
 .lang{position:absolute;top:0;right:0}
+.lang label[for=l-id]{margin-right:-8px}
 nav{display:flex;flex-wrap:wrap;gap:0 16px;padding-right:60px;border-bottom:1px solid var(--line)}
 nav a{display:flex;align-items:center;min-height:44px;font-size:.86rem;font-weight:600;color:var(--soft);text-decoration:none}
 [id$=masalah],[id$=lacak],[id$=solusi],[id$=bukti]{scroll-margin-top:20px}
